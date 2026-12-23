@@ -24,8 +24,8 @@ Android / iOS are not supported even if you can run cryptsetup. These distros ar
 
 Make executable and run:
 
-    chmod +x /luks-container-management-script-v4.x.sh
-    sudo ./luks-container-management-script-v4.x.sh
+    chmod +x /luks-container-management-script-v5.x.sh
+    sudo ./luks-container-management-script-v5.x.sh
 
 # IMPORTANT INFORMATION
 
