@@ -1,6 +1,6 @@
 # LUKS Container Management Script
 
-Version 5.6
+Version 5.7
 
 # PURPOSE
 
@@ -12,7 +12,7 @@ So why use LUKS, when other file encryption software is available? Because it's 
 
 Of course, the single most important security factor is the strength of the password so **USE A STRONG PASSWORD!**
 
-Only LUKS container files can be created (.bin). Partitions are **NOT supported**. This script can work with multiple LUKS file containers.
+Only LUKS container files can be created. Partitions are **NOT supported**. This script can work with multiple LUKS file containers.
 
 # SYSTEM REQUIREMENTS
 
@@ -29,7 +29,7 @@ Make executable and run:
 
 # IMPORTANT INFORMATION
 
-1. Binary images use base-10 numbers. Final container size will be smaller when measured in GB. So creating a 1000 MB container will actually result in a final size of 0.97 GB (eg. 1 GB = 1024 MB). Take this into consideration when creating the target image size.
+1. Container images use base-10 numbers. Final container size will be smaller when measured in GB. So creating a 1000 MB container will actually result in a final size of 0.97 GB (eg. 1 GB = 1024 MB). Take this into consideration when creating the target image size.
 
 2. Resizing LUKS containers is inherently risky. Especially when truncating.
 
